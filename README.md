@@ -60,27 +60,6 @@ erDiagram
 
 **Cardinalidad (`1:N`):** Un departamento puede tener cero, uno o muchos empleados asignados, mientras que cada empleado pertenece obligatoriamente a un único departamento.
 
-## Instrucciones de Ejecución
-
-### Requisitos previos
-* MySQL Server 8.0 o superior (necesario para la validación activa de restricciones `CHECK`).
-* MySQL Workbench o cliente de línea de comandos (`mysql`).
-
-### Opción 1: Desde la terminal (CLI)
-
-1. Clona el repositorio y entra a la carpeta del proyecto:
-   ```bash
-   git clone <URL_DE_TU_REPOSITORIO>
-   cd <NOMBRE_DE_LA_CARPETA>
-   ```
-2. Ejecuta el script de estructura (`schema.sql`):
-   ```bash
-   mysql -u root -p < schema.sql
-   ```
-3. Ejecuta el script de datos de prueba y consultas de verificación (`data.sql`):
-   ```bash
-   mysql -u root -p < data.sql
-   ```
 
 ### Opción 2: Desde MySQL Workbench
 
